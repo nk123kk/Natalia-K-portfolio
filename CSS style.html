@@ -1,0 +1,54 @@
+:root {
+  --navy: #0a1f44;
+  --gold: #caa14c;
+  --light: #f6f7fb;
+  --ink: #17202a;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--ink);
+  background-color: white;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  box-shadow: 0 6px 20px rgba(10, 31, 68, 0.08);
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: var(--navy);
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  background-color: #e6bf65;
+}
+
+.hero {
+  background: radial-gradient(1000px 400px at -10% -10%, #264a8a 0%, #0a1f44 45%, #06152d 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+  padding: 120px 0;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+footer {
+  background: var(--light);
+  padding: 1.25rem 0;
+}
+
+
